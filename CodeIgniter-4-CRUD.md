@@ -1,4 +1,4 @@
-## uke lillahita / tekweb labjut B / 1800016153
+## uke lillahita / 1800016153
 
 1. Buat database dan pada tabel kita isikan seperti ini
 ![Screenshot (116)](https://user-images.githubusercontent.com/62324907/87852085-38ae2380-c929-11ea-8502-caf9ab796652.png)
